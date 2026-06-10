@@ -1,0 +1,374 @@
+#MainContainer {
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(18, 18, 40);
+}
+
+.page {
+    flex-grow: 1;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+    padding-left: 22px;
+    padding-right: 22px;
+    padding-top: 36px;
+    padding-bottom: 20px;
+    background-color: rgb(18, 18, 40);
+}
+
+.hidden {
+    display: none;
+}
+
+.header {
+    background-color: rgb(41, 99, 240);
+    padding-top: 24px;
+    padding-bottom: 24px;
+    margin-bottom: 32px;
+    align-items: center;
+    border-radius: 16px;
+}
+
+.header-title {
+    color: white;
+    font-size: 26px;
+    -unity-font-style: bold;
+    white-space: nowrap;
+    -unity-text-align: middle-center;
+}
+
+.form-box {
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.title {
+    font-size: 28px;
+    color: white;
+    -unity-font-style: bold;
+    margin-bottom: 12px;
+    margin-top: 0;
+}
+
+.input-label {
+    color: white;
+    font-size: 16px;
+    -unity-font-style: bold;
+    margin-bottom: 4px;
+    margin-top: 8px;
+}
+
+.text-input {
+    height: 44px;
+    font-size: 16px;
+    margin-bottom: 0;
+    background-color: white;
+    color: black;
+    border-radius: 12px;
+    border-width: 0;
+}
+
+.text-input > #unity-text-input {
+    background-color: transparent;
+    border-width: 0;
+    padding-left: 8px;
+    padding-right: 8px;
+    border-radius: 12px;
+}
+
+.slider {
+    margin-bottom: 6px;
+    margin-top: 2px;
+    height: 24px;
+}
+
+.slider-label-row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.slider-value-label {
+    color: white;
+    font-size: 16px;
+    -unity-font-style: bold;
+    margin-top: 8px;
+}
+
+.primary-button {
+    height: 46px;
+    font-size: 17px;
+    margin-top: 8px;
+    background-color: rgb(72, 169, 77);
+    color: white;
+    border-radius: 20px;
+    border-width: 0;
+}
+
+.primary-button:hover {
+    background-color: rgb(62, 150, 67);
+}
+
+.primary-button:active {
+    background-color: rgb(54, 134, 59);
+}
+
+.secondary-button {
+    height: 44px;
+    font-size: 17px;
+    margin-top: 6px;
+    background-color: rgb(41, 99, 240);
+    color: white;
+    border-radius: 18px;
+    border-width: 0;
+}
+
+.secondary-button:hover {
+    background-color: rgb(34, 86, 215);
+}
+
+.secondary-button:active {
+    background-color: rgb(28, 74, 192);
+}
+
+.danger-button {
+    height: 44px;
+    font-size: 17px;
+    margin-top: 6px;
+    background-color: rgb(250, 78, 78);
+    color: white;
+    border-radius: 18px;
+    border-width: 0;
+}
+
+.danger-button:hover {
+    background-color: rgb(230, 64, 64);
+}
+
+.danger-button:active {
+    background-color: rgb(210, 54, 54);
+}
+
+.error-label {
+    color: rgb(250, 78, 78);
+    font-size: 15px;
+    margin-top: 4px;
+    margin-bottom: 4px;
+    white-space: normal;
+}
+
+.success-label {
+    color: rgb(72, 169, 77);
+    font-size: 14px;
+    margin-top: 4px;
+    margin-bottom: 6px;
+    white-space: normal;
+}
+
+.result-label {
+    color: white;
+    font-size: 15px;
+    margin-top: 8px;
+    margin-bottom: 0;
+    white-space: normal;
+}
+
+.result-card {
+    font-size: 20px;
+    -unity-font-style: bold;
+    color: white;
+    background-color: rgb(30, 30, 58);
+    border-radius: 14px;
+    padding-top: 12px;
+    padding-bottom: 16px;
+    padding-left: 16px;
+    padding-right: 16px;
+    margin-top: 10px;
+    border-width: 1px;
+    border-color: rgb(58, 58, 95);
+}
+
+.dropdown-field {
+    height: 44px;
+    font-size: 16px;
+    margin-bottom: 0;
+    background-color: white;
+    color: black;
+    border-radius: 12px;
+    border-width: 0;
+}
+
+.dropdown-field > #unity-popup-field__input {
+    background-color: transparent;
+    border-width: 0;
+    padding-left: 8px;
+    border-radius: 12px;
+}
+
+.schedule-card {
+    background-color: rgb(30, 30, 58);
+    border-radius: 16px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    padding-left: 12px;
+    padding-right: 12px;
+    margin-bottom: 16px;
+    border-width: 1px;
+    border-color: rgb(55, 55, 90);
+}
+
+.card-heading {
+    color: rgb(150, 150, 210);
+    font-size: 15px;
+    -unity-font-style: bold;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.card-body {
+    color: white;
+    font-size: 18px;
+    white-space: normal;
+    -unity-paragraph-spacing: 16px;
+}
+
+.section-title {
+    color: rgb(170, 170, 220);
+    font-size: 17px;
+    -unity-font-style: bold;
+    margin-top: 14px;
+    margin-bottom: 10px;
+}
+
+.week-row {
+    flex-direction: row;
+    align-items: stretch;
+    margin-bottom: 8px;
+}
+
+.week-day {
+    width: 46px;
+    flex-shrink: 0;
+    color: white;
+    font-size: 14px;
+    -unity-font-style: bold;
+    background-color: rgb(41, 99, 240);
+    border-radius: 8px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-left: 4px;
+    padding-right: 4px;
+    margin-right: 6px;
+    -unity-text-align: middle-center;
+}
+
+.week-type {
+    flex-grow: 1;
+    flex-shrink: 1;
+    color: white;
+    font-size: 15px;
+    background-color: rgb(45, 45, 78);
+    border-radius: 8px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-right: 6px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    -unity-text-align: middle-left;
+}
+
+.week-duration {
+    flex-shrink: 0;
+    color: rgb(185, 185, 225);
+    font-size: 14px;
+    background-color: rgb(42, 42, 74);
+    border-radius: 8px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-left: 9px;
+    padding-right: 9px;
+    white-space: nowrap;
+    overflow: hidden;
+    -unity-text-align: middle-right;
+}
+
+.button-row {
+    flex-direction: row;
+    margin-top: 8px;
+}
+
+.row-button {
+    flex-grow: 1;
+    margin-left: 4px;
+    margin-right: 4px;
+}
+
+.settings-toggle {
+    color: white;
+    font-size: 18px;
+    margin-top: 16px;
+    margin-bottom: 8px;
+}
+
+#MainContainer.light-mode {
+    background-color: rgb(235, 235, 250);
+}
+
+#MainContainer.light-mode .page {
+    background-color: rgb(235, 235, 250);
+}
+
+#MainContainer.light-mode .title {
+    color: rgb(20, 20, 60);
+}
+
+#MainContainer.light-mode .input-label {
+    color: rgb(25, 25, 65);
+}
+
+#MainContainer.light-mode .result-label {
+    color: rgb(20, 20, 60);
+}
+
+#MainContainer.light-mode .settings-toggle {
+    color: rgb(20, 20, 60);
+}
+
+#MainContainer.light-mode .slider-value-label {
+    color: rgb(30, 30, 70);
+}
+
+#MainContainer.light-mode .schedule-card {
+    background-color: rgb(220, 220, 240);
+    border-color: rgb(190, 190, 215);
+}
+
+#MainContainer.light-mode .card-heading {
+    color: rgb(70, 70, 120);
+}
+
+#MainContainer.light-mode .card-body {
+    color: rgb(18, 18, 55);
+}
+
+#MainContainer.light-mode .section-title {
+    color: rgb(70, 70, 120);
+}
+
+#MainContainer.light-mode .result-card {
+    color: white;
+}
+
+#MainContainer.light-mode .week-type {
+    background-color: rgb(210, 210, 232);
+    color: rgb(20, 20, 60);
+}
+
+#MainContainer.light-mode .week-duration {
+    background-color: rgb(210, 210, 232);
+    color: rgb(70, 70, 120);
+}

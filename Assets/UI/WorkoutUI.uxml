@@ -1,0 +1,110 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="WorkoutUIStyle.uss" />
+
+    <ui:VisualElement name="MainContainer">
+
+        <ui:VisualElement name="LoginPage" class="page">
+            <ui:VisualElement class="header">
+                <ui:Label text="Workout Planner" class="header-title" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="form-box">
+                <ui:Label text="Email" class="input-label" />
+                <ui:TextField name="UsernameInput" class="text-input" />
+
+                <ui:Label text="Password" class="input-label" />
+                <ui:TextField name="PasswordInput" password="true" class="text-input" />
+
+                <ui:Label name="LoginErrorLabel" class="error-label" />
+                <ui:Label name="LoginSuccessLabel" class="success-label" />
+
+                <ui:Button name="LoginButton" text="Login" class="primary-button" />
+                <ui:Button name="SignupButton" text="Sign Up" class="secondary-button" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="WorkoutPage" class="page hidden">
+            <ui:Label name="titleLabel" text="Volume Calculator" class="title" />
+
+            <ui:VisualElement class="slider-label-row">
+                <ui:Label text="Sleep Quality" class="input-label" />
+                <ui:Label name="sleepValueLabel" text="5" class="slider-value-label" />
+            </ui:VisualElement>
+            <ui:SliderInt name="sleepSlider" low-value="1" high-value="10" value="5" class="slider" />
+
+            <ui:VisualElement class="slider-label-row">
+                <ui:Label text="Energy Level" class="input-label" />
+                <ui:Label name="energyValueLabel" text="7" class="slider-value-label" />
+            </ui:VisualElement>
+            <ui:SliderInt name="energySlider" low-value="1" high-value="10" value="7" class="slider" />
+
+            <ui:VisualElement class="slider-label-row">
+                <ui:Label text="Meal Quality" class="input-label" />
+                <ui:Label name="mealValueLabel" text="5" class="slider-value-label" />
+            </ui:VisualElement>
+            <ui:SliderInt name="mealSlider" low-value="1" high-value="10" value="5" class="slider" />
+
+            <ui:VisualElement class="slider-label-row">
+                <ui:Label text="Muscle Soreness" class="input-label" />
+                <ui:Label name="sorenessValueLabel" text="2" class="slider-value-label" />
+            </ui:VisualElement>
+            <ui:SliderInt name="sorenessSlider" low-value="1" high-value="10" value="2" class="slider" />
+
+            <ui:Button name="calculateButton" text="Calculate" class="primary-button" />
+            <ui:Label name="resultLabel" text="" class="result-label result-card" />
+
+            <ui:Button name="GoToScheduleButton" text="Schedule" class="secondary-button" />
+            <ui:Button name="GoToSettingsButton" text="Settings" class="secondary-button" />
+            <ui:Button name="WorkoutLogoutButton" text="Logout" class="danger-button" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="SchedulePage" class="page hidden">
+            <ui:Label text="Schedule" class="title" />
+
+            <ui:VisualElement name="ScheduleViewContainer">
+                <ui:VisualElement class="schedule-card">
+                    <ui:Label text="Today" class="card-heading" />
+                    <ui:Label name="TodayScheduleLabel" text="No workout scheduled" class="card-body" />
+                </ui:VisualElement>
+
+                <ui:Label text="This Week" class="section-title" />
+                <ui:VisualElement class="schedule-card">
+                    <ui:VisualElement name="WeekOverviewContainer" />
+                </ui:VisualElement>
+
+                <ui:VisualElement class="button-row">
+                    <ui:Button name="EditScheduleButton" text="Add / Edit" class="primary-button row-button" />
+                    <ui:Button name="BackToWorkoutButton" text="Back" class="secondary-button row-button" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement name="ScheduleEditContainer" class="hidden">
+                <ui:Label text="Select Day" class="input-label" />
+                <ui:DropdownField name="ScheduleDayDropdown" class="dropdown-field" />
+
+                <ui:Label text="Workout Type" class="input-label" />
+                <ui:DropdownField name="ScheduleTypeInput" class="dropdown-field" />
+
+                <ui:Label text="Duration (minutes)" class="input-label" />
+                <ui:TextField name="ScheduleDurationInput" class="text-input" />
+
+                <ui:Button name="SaveScheduleButton" text="Save" class="primary-button" />
+                <ui:Label name="SavedScheduleLabel" text="" class="result-label" />
+                <ui:Button name="DoneEditingButton" text="Back to Schedule" class="secondary-button" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="SettingsPage" class="page hidden">
+            <ui:Label text="Settings" class="title" />
+
+            <ui:Label name="UserEmailLabel" text="" class="input-label" />
+
+            <ui:Toggle name="DarkModeToggle" text="Dark Mode" class="settings-toggle" />
+
+            <ui:Button name="ResetDataButton" text="Reset App Data" class="danger-button" />
+            <ui:Label name="SettingsMessageLabel" text="" class="result-label" />
+            <ui:Button name="SettingsBackButton" text="Back to Workout" class="secondary-button" />
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>
