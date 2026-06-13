@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "918514584850",
+    "project_id": "gymapp-98be2",
+    "storage_bucket": "gymapp-98be2.firebasestorage.app",
+    "firebase_url": "https://gymapp-98be2-default-rtdb.europe-west1.firebasedatabase.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:918514584850:android:de8679fbf0f5a0f4be37cb",
+        "android_client_info": {
+          "package_name": "com.Ibrahim.gymworkoutplanner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvbd8ffh4WXWjceEsePEXLuPobLPcUZcE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
