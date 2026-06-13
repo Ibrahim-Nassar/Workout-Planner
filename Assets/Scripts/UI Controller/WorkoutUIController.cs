@@ -430,6 +430,12 @@ public class WorkoutUIController : MonoBehaviour
         darkModeToggle.value = true;
         ApplyTheme(true);
 
+        if (FirebaseManager.Instance != null)
+            FirebaseManager.Instance.ClearAllSchedules(() => {
+                UpdateTodaySchedule();
+                LoadWeekOverview();
+            });
+
         settingsMessageLabel.text = "All data has been reset.";
     }
 

@@ -106,6 +106,20 @@ public class FirebaseManager : MonoBehaviour
         });
     }
 
+    public void ClearAllSchedules(Action onComplete)
+    {
+        if (db == null || currentUser == null)
+        {
+            onComplete();
+            return;
+        }
+
+        db.Child("users/" + currentUser.UserId + "/schedule").RemoveValueAsync().ContinueWithOnMainThread(t => {
+            if (t.IsFaulted) Debug.LogError("Clear schedules failed: " + t.Exception.Message);
+            onComplete();
+        });
+    }
+
     public void LoadAllSchedules(Action<Dictionary<string, string[]>> onLoaded)
     {
         if (db == null || currentUser == null)
